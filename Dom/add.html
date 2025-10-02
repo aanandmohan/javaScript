@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content=
+        "width=device-width, initial-scale=1.0">
+
+    <script>
+        function add() {
+
+            // Get the values of fNum and sNum using getAttribute()
+            const fNum = Number(document.getElementById("fNum").value);
+            const sNum = Number(document.getElementById("sNum").value);
+            const result = fNum + sNum;
+
+            // Output the result in green colour
+            const output = "Sum of two numbers is " + result;
+            document.getElementById("result").style = "color:green";
+            document.getElementById("result").innerHTML = output;
+        }
+    </script>
+</head>
+
+<body>
+    <h1 style="color:green;">
+        GeeksforGeeks
+    </h1>
+
+    <b>Enter first number :- </b>
+    <input type="number" id="fNum">
+    <br><br>
+
+    <b>Enter second number :- </b>
+    <input type="number" id="sNum">
+    <br><br>
+    
+    <button onclick="add()">Add</button>
+
+    <p id="result"></p>
+</body>
+
+</html>

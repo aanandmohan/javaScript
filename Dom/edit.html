@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content=
+        "width=device-width, initial-scale=1.0">
+
+    <script>
+        function modify() {
+
+            // Update style attribute of element "heading"
+            let heading = document.getElementById("heading");
+            heading.setAttribute("style", "color:green");
+
+            // Add style attribute to element "tagLine"
+            let tagLine = document.getElementById("tagLine");
+            tagLine.setAttribute("style", "color:blue");
+           
+        }
+      
+    </script>
+</head>
+
+<body>
+    <h1 id="heading">
+        GeeksforGeeks
+    </h1>
+
+    <p id="tagLine">- Society Of Geeks</p>
+
+    <button onclick="modify()">
+        Click to modify
+    </button>
+    <button onclick="remove()">removeAttribut</button>
+</body>
+
+</html>

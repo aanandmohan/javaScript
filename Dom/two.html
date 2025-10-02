@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+ 
+    <title>Document</title>
+</head>
+<body style="background-color: black;color: white;">
+    <h1 id="heading">add</h1>
+    <b>Enter second element</b>
+   <input type="number" id="fnum">
+   <br><br>
+   <b>Enter second element </b>
+   <input type="number" id="snum">
+   <br><br>
+   <button onclick="add()">ADD</button>
+   <p id="result"></p>
+
+   
+</body>
+  <script>
+    document.getElementById("heading").style.color="red"
+    function add(){
+
+      const fnum= Number(document.getElementById("fnum").value);
+      const snum=Number(document.getElementById("snum").value);
+      const result = fnum+snum;
+      const output="sum of two number"+ result;
+      document.getElementById("result").style.color="red";
+      document.getElementById("result").innerHTML=output;
+    }
+   
+  </script>
+</html>

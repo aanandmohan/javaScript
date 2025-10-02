@@ -1,0 +1,31 @@
+<html>
+<head>
+    <style>
+        .highlight {
+            color: red;
+            font-weight: bold;
+        }
+        .bold {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body style="background-color: black;color: white;">
+    <div id="example" class="bold">This is a text element with the "bold" class.</div>
+
+    <button onclick="addClass()">Add 'highlight' Class</button>
+    <button onclick="removeClass()">Remove 'bold' Class</button>
+    <button onclick="toggleClass()">Toggle 'highlight' Class</button>
+    <script>
+        function addClass() {
+            document.getElementById("example").classList.add("highlight");
+        }
+        function removeClass() {
+            document.getElementById("example").classList.remove("bold");
+        }
+        function toggleClass() {
+            document.getElementById("example").classList.toggle("highlight");
+        }
+    </script>
+</body>
+</html>
